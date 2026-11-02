@@ -1,0 +1,10 @@
+# Contoh konfigurasi minimum DevStack (sesuai praktikum).
+# GANTI password di bawah dengan password kuat milikmu sendiri,
+# dan jangan commit file local.conf asli ke GitHub.
+
+[[local|localrc]]
+
+ADMIN_PASSWORD=GANTI_PASSWORD_INI
+DATABASE_PASSWORD=$ADMIN_PASSWORD
+RABBIT_PASSWORD=$ADMIN_PASSWORD
+SERVICE_PASSWORD=$ADMIN_PASSWORD

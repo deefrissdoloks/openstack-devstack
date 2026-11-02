@@ -1,0 +1,8 @@
+# Jangan pernah commit private key / kredensial
+*.pem
+*.key
+id_rsa*
+openrc*
+clouds.yaml
+local.conf
+.env
