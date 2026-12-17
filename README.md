@@ -11,7 +11,7 @@
 
 **Defris Doloksaribu** · NIM 43324047 · D3 Teknologi Komputer, Institut Teknologi Del · 2026
 
-[📄 Laporan PDF](docs/Laporan-Praktikum-OpenStack-DevStack.pdf) · [📝 Laporan DOCX](docs/Laporan-Praktikum-OpenStack-DevStack.docx) · [🌐 Proyek CyberShield](https://github.com/defrisdoloksaribu/cybershield-improved) · [🔗 Portofolio](https://deefrissdoloks.github.io/defris-dolokaribu-portfolio/)
+[📄 Laporan PDF](docs/Laporan-Praktikum-OpenStack-DevStack.pdf) · 
 
 </div>
 
